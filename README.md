@@ -6,10 +6,11 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**146 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**146 hand-picked projects**, checked every week for dead links, archived projects and missing licences. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
+- [Most Starred](#most-starred)
 - [How to Use This List](#how-to-use-this-list)
 - [Ideas and First Steps](#ideas-and-first-steps)
 - [Web Apps and Management Systems](#web-apps-and-management-systems)
@@ -27,6 +28,16 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Games and Graphics](#games-and-graphics)
 - [Interview Preparation](#interview-preparation)
 - [Report, Diagrams and Resume](#report-diagrams-and-resume)
+- [Related Lists](#related-lists)
+- [More Awesome Lists](#more-awesome-lists)
+- [Contributing](#contributing)
+
+## Most Starred
+
+The ten projects in this list with the most stars on GitHub. This table updates itself every week.
+
+<!-- stars:start -->
+<!-- stars:end -->
 
 ## How to Use This List
 
@@ -295,3 +306,49 @@ The part that gets marks.
 - [Awesome-CV](https://github.com/posquit0/Awesome-CV) - LaTeX template for a resume and a cover letter.
 
 **[Back to top](#contents)**
+
+## Related Lists
+
+- [awesome](https://github.com/sindresorhus/awesome) - The list of all awesome lists.
+
+**[Back to top](#contents)**
+
+## More Awesome Lists
+
+Other curated lists from the same maintainer:
+
+- [Awesome Open Source Projects](https://github.com/karthikrshet/awesome-open-source-projects) - open source projects by the curator and by anyone who adds one.
+- [Awesome Local Emulators](https://github.com/karthikrshet/awesome-local-emulators) - tools that run clouds, databases, payments and AI APIs on your own machine.
+- [Awesome Indian Language AI](https://github.com/karthikrshet/awesome-indian-language-ai) - speech, translation and language model tools for Indian languages.
+- [Awesome MCP Security](https://github.com/karthikrshet/awesome-mcp-security) - scanners, gateways and guardrails for MCP servers and AI agents.
+- [Awesome AI Agent Reliability](https://github.com/karthikrshet/awesome-ai-agent-reliability) - open-source tools for making AI agents reliable in production.
+- [Awesome Claude Skills](https://github.com/karthikrshet/awesome-claude-skills) - Claude skills, Claude Code plugins and agent skills.
+- [Awesome Coding Agents](https://github.com/karthikrshet/awesome-coding-agents) - open-source AI coding agents and the tools around them.
+- [Awesome Indian Payments](https://github.com/karthikrshet/awesome-indian-payments) - open-source SDKs and tools for building payments in India.
+
+**[Back to top](#contents)**
+
+## Contributing
+
+Do you know a project that belongs here, or did you make one? Add it in five steps:
+
+1. Star this repository.
+2. [Open README.md for editing](https://github.com/karthikrshet/awesome-final-year-projects/edit/main/README.md). GitHub makes a copy for you.
+3. Go to the section that fits, and add one line at the end of it:
+
+   ```
+   - [repo-name](https://github.com/owner/repo-name) - One sentence on what it does, ending with a period.
+   ```
+
+4. Press **Commit changes**, then **Propose changes**, then **Create pull request**. Use the title `Add repo-name`.
+5. Wait for the check. It tells you if something needs a fix.
+
+You do not need to change the number of projects or the star table, because they update themselves. The [contributing guide](CONTRIBUTING.md) has the rules and the steps for the command line.
+
+Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-final-year-projects/issues/new/choose).
+
+## License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
+
+Curated by [Karthik Rajesh Shet](https://github.com/karthikrshet) ([karthikshet.com](https://karthikshet.com)). The list includes some of his own projects. To the extent possible under law, the curator has waived all copyright to this list.
