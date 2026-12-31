@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**111 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**116 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -21,6 +21,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [IoT and Robotics](#iot-and-robotics)
 - [Mobile Apps](#mobile-apps)
 - [Maps, Transport and Drones](#maps-transport-and-drones)
+- [Blockchain and Voting](#blockchain-and-voting)
 
 ## How to Use This List
 
@@ -210,5 +211,17 @@ Projects about places and movement.
 - [OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) - Plans trips by bus, train, bicycle and on foot, in Java.
 - [organicmaps](https://github.com/organicmaps/organicmaps) - Offline maps for phones.
 - [ODM](https://github.com/OpenDroneMap/ODM) - Makes maps and 3D models from drone photos.
+
+**[Back to top](#contents)**
+
+## Blockchain and Voting
+
+Contracts, certificates and elections.
+
+- [scaffold-eth-2](https://github.com/scaffold-eth/scaffold-eth-2) - Starter kit for apps on Ethereum.
+- [openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) - Tested building blocks for smart contracts.
+- [fabric-samples](https://github.com/hyperledger/fabric-samples) - Sample networks and apps for Hyperledger Fabric.
+- [foundry-full-course-cu](https://github.com/cyfrin/foundry-full-course-cu) - Course on smart contracts with Foundry.
+- [helios-server](https://github.com/benadida/helios-server) - Voting system where voters can check that their vote was counted, in Python.
 
 **[Back to top](#contents)**
