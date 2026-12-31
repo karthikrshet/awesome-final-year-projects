@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**116 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**125 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -22,6 +22,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Mobile Apps](#mobile-apps)
 - [Maps, Transport and Drones](#maps-transport-and-drones)
 - [Blockchain and Voting](#blockchain-and-voting)
+- [Cloud, DevOps and Data](#cloud-devops-and-data)
 
 ## How to Use This List
 
@@ -223,5 +224,21 @@ Contracts, certificates and elections.
 - [fabric-samples](https://github.com/hyperledger/fabric-samples) - Sample networks and apps for Hyperledger Fabric.
 - [foundry-full-course-cu](https://github.com/cyfrin/foundry-full-course-cu) - Course on smart contracts with Foundry.
 - [helios-server](https://github.com/benadida/helios-server) - Voting system where voters can check that their vote was counted, in Python.
+
+**[Back to top](#contents)**
+
+## Cloud, DevOps and Data
+
+Services, monitoring and dashboards.
+
+- [microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) - Online shop with eleven services for learning Kubernetes.
+- [opentelemetry-demo](https://github.com/open-telemetry/opentelemetry-demo) - Shop with many services that shows how to trace a problem.
+- [spring-petclinic-microservices](https://github.com/spring-petclinic/spring-petclinic-microservices) - The Spring sample application split into services.
+- [spring-petclinic](https://github.com/spring-projects/spring-petclinic) - Sample application for learning Spring Boot.
+- [awesome-compose](https://github.com/docker/awesome-compose) - Ready Compose files for common combinations of services.
+- [netdata](https://github.com/netdata/netdata) - Shows what a server is doing, second by second.
+- [superset](https://github.com/apache/superset) - Dashboards and charts on top of a database.
+- [airflow](https://github.com/apache/airflow) - Runs data jobs on a schedule, written in Python.
+- [aegisheal](https://github.com/karthikrshet/aegisheal) - Watches services, finds the cause of a failure with an AI agent and starts a recovery.
 
 **[Back to top](#contents)**
