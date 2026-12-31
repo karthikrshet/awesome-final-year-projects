@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**89 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**101 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -18,6 +18,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Machine Learning and Computer Vision](#machine-learning-and-computer-vision)
 - [AI Agents and Language Models](#ai-agents-and-language-models)
 - [Cyber Security](#cyber-security)
+- [IoT and Robotics](#iot-and-robotics)
 
 ## How to Use This List
 
@@ -164,5 +165,24 @@ Only test systems that you own or that are made for practice.
 - [lynis](https://github.com/CISOfy/lynis) - Checks the security settings of a Linux computer.
 - [passkey-payments](https://github.com/karthikrshet/passkey-payments) - Approves a payment with a passkey that is tied to the amount and the payee.
 - [mcp-kavach](https://github.com/karthikrshet/mcp-kavach) - Scans the tools of AI agents for leaked secrets and hidden instructions.
+
+**[Back to top](#contents)**
+
+## IoT and Robotics
+
+Projects with sensors, boards and robots.
+
+- [core](https://github.com/home-assistant/core) - Home automation that runs in your own house, in Python.
+- [esphome](https://github.com/esphome/esphome) - Turns an ESP32 or ESP8266 board into a smart device with a short file.
+- [Tasmota](https://github.com/arendst/Tasmota) - Firmware for ESP boards with a web page and MQTT.
+- [node-red](https://github.com/node-red/node-red) - Connects devices and services by drawing lines between blocks.
+- [thingsboard](https://github.com/thingsboard/thingsboard) - IoT platform for collecting data and showing it on dashboards, in Java.
+- [IoT-For-Beginners](https://github.com/microsoft/IoT-For-Beginners) - Course with IoT projects from farm to table.
+- [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) - Robotics algorithms in Python with animations.
+- [lerobot](https://github.com/huggingface/lerobot) - Models, datasets and tools for real robots.
+- [donkeycar](https://github.com/autorope/donkeycar) - Library for a small self-driving car that you build yourself.
+- [Farmbot-Web-App](https://github.com/FarmBot/Farmbot-Web-App) - Web app of a robot that plants and waters a garden.
+- [frigate](https://github.com/blakeblackshear/frigate) - Finds people and objects in the video of security cameras.
+- [firmware](https://github.com/meshtastic/firmware) - Firmware for sending messages over long distances without a phone network.
 
 **[Back to top](#contents)**
