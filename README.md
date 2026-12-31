@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**128 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**133 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -24,6 +24,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Blockchain and Voting](#blockchain-and-voting)
 - [Cloud, DevOps and Data](#cloud-devops-and-data)
 - [Payments and Finance](#payments-and-finance)
+- [Games and Graphics](#games-and-graphics)
 
 ## How to Use This List
 
@@ -251,5 +252,17 @@ Money, without real money.
 - [payment-gateway](https://github.com/karthikrshet/payment-gateway) - Small simulated payment gateway with PostgreSQL, signed webhooks and a dashboard.
 - [SandPay](https://github.com/karthikrshet/SandPay) - Runs 15 payment gateways on localhost, so that you can add payments to your project without keys.
 - [trailcut](https://github.com/karthikrshet/trailcut) - Reads an Indian mutual fund statement and plans the switch to Direct plans.
+
+**[Back to top](#contents)**
+
+## Games and Graphics
+
+Things that move on the screen.
+
+- [godot](https://github.com/godotengine/godot) - Game engine for 2D and 3D games.
+- [godot-demo-projects](https://github.com/godotengine/godot-demo-projects) - Small complete games and demos for Godot.
+- [phaser](https://github.com/phaserjs/phaser) - Framework for 2D games in the browser.
+- [three.js](https://github.com/mrdoob/three.js) - 3D graphics in the browser.
+- [rickshaw-royale](https://github.com/karthikrshet/rickshaw-royale) - 3D battle royale around MG Road in Bengaluru, in Three.js.
 
 **[Back to top](#contents)**
