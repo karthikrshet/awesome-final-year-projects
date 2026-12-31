@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**125 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**128 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -23,6 +23,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Maps, Transport and Drones](#maps-transport-and-drones)
 - [Blockchain and Voting](#blockchain-and-voting)
 - [Cloud, DevOps and Data](#cloud-devops-and-data)
+- [Payments and Finance](#payments-and-finance)
 
 ## How to Use This List
 
@@ -240,5 +241,15 @@ Services, monitoring and dashboards.
 - [superset](https://github.com/apache/superset) - Dashboards and charts on top of a database.
 - [airflow](https://github.com/apache/airflow) - Runs data jobs on a schedule, written in Python.
 - [aegisheal](https://github.com/karthikrshet/aegisheal) - Watches services, finds the cause of a failure with an AI agent and starts a recovery.
+
+**[Back to top](#contents)**
+
+## Payments and Finance
+
+Money, without real money.
+
+- [payment-gateway](https://github.com/karthikrshet/payment-gateway) - Small simulated payment gateway with PostgreSQL, signed webhooks and a dashboard.
+- [SandPay](https://github.com/karthikrshet/SandPay) - Runs 15 payment gateways on localhost, so that you can add payments to your project without keys.
+- [trailcut](https://github.com/karthikrshet/trailcut) - Reads an Indian mutual fund statement and plans the switch to Direct plans.
 
 **[Back to top](#contents)**
