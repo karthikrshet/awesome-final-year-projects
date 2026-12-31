@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**107 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**111 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -20,6 +20,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Cyber Security](#cyber-security)
 - [IoT and Robotics](#iot-and-robotics)
 - [Mobile Apps](#mobile-apps)
+- [Maps, Transport and Drones](#maps-transport-and-drones)
 
 ## How to Use This List
 
@@ -198,5 +199,16 @@ Android, iOS and Flutter.
 - [localsend](https://github.com/localsend/localsend) - Sends files between devices in the same network, in Flutter.
 - [apidash](https://github.com/foss42/apidash) - API client for desktop and mobile, in Flutter.
 - [smooth-app](https://github.com/openfoodfacts/smooth-app) - Scans food and shows what is in it, in Flutter.
+
+**[Back to top](#contents)**
+
+## Maps, Transport and Drones
+
+Projects about places and movement.
+
+- [traccar](https://github.com/traccar/traccar) - GPS tracking server for vehicles, in Java.
+- [OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) - Plans trips by bus, train, bicycle and on foot, in Java.
+- [organicmaps](https://github.com/organicmaps/organicmaps) - Offline maps for phones.
+- [ODM](https://github.com/OpenDroneMap/ODM) - Makes maps and 3D models from drone photos.
 
 **[Back to top](#contents)**
