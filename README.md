@@ -6,12 +6,13 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**8 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**27 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
 - [How to Use This List](#how-to-use-this-list)
 - [Ideas and First Steps](#ideas-and-first-steps)
+- [Web Apps and Management Systems](#web-apps-and-management-systems)
 
 ## How to Use This List
 
@@ -35,5 +36,31 @@ Where to look when you do not have an idea yet.
 - [free-programming-books](https://github.com/EbookFoundation/free-programming-books) - Free programming books and courses in many languages, Hindi and Tamil included.
 - [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) - Roadmaps that show what to learn for each kind of developer job.
 - [first-contributions](https://github.com/firstcontributions/first-contributions) - Practice repository for your first pull request.
+
+**[Back to top](#contents)**
+
+## Web Apps and Management Systems
+
+Complete applications with logins, databases and reports.
+
+- [snipe-it](https://github.com/grokability/snipe-it) - Asset management for the computers and equipment of an organisation, in PHP.
+- [InvenTree](https://github.com/inventree/InvenTree) - Stock and parts management, in Python and Django.
+- [opensourcepos](https://github.com/opensourcepos/opensourcepos) - Point of sale for shops, in PHP and MySQL.
+- [hrms](https://github.com/frappe/hrms) - HR and payroll with leave and attendance, in Python.
+- [firefly-iii](https://github.com/firefly-iii/firefly-iii) - Personal finance manager, in PHP and Laravel.
+- [actual](https://github.com/actualbudget/actual) - Budget app that keeps its data on your device, in TypeScript.
+- [grocy](https://github.com/grocy/grocy) - Manages groceries and the household, in PHP.
+- [calibre-web](https://github.com/janeczku/calibre-web) - Web library for e-books, in Python.
+- [memos](https://github.com/usememos/memos) - Notes app with a small code base, in Go and React.
+- [linkwarden](https://github.com/linkwarden/linkwarden) - Bookmark manager for teams that also saves the pages, in TypeScript.
+- [karakeep](https://github.com/karakeep-app/karakeep) - Saves links, notes and images, and tags them with AI.
+- [kanboard](https://github.com/kanboard/kanboard) - Kanban board for projects, in PHP. It is complete and gets fixes only.
+- [wekan](https://github.com/wekan/wekan) - Kanban board for teams, in JavaScript.
+- [excalidraw](https://github.com/excalidraw/excalidraw) - Whiteboard for drawing together, in TypeScript and React.
+- [umami](https://github.com/umami-software/umami) - Website statistics that respect privacy, in TypeScript.
+- [uptime-kuma](https://github.com/louislam/uptime-kuma) - Watches websites and sends an alert when one is down, in JavaScript.
+- [immich](https://github.com/immich-app/immich) - Photo and video library with search and a mobile app.
+- [supabase](https://github.com/supabase/supabase) - Backend platform with Postgres, logins and storage.
+- [eShop](https://github.com/dotnet/eShop) - Online shop that shows how to build services with .NET.
 
 **[Back to top](#contents)**
