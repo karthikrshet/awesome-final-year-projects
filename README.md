@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**37 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**43 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -14,6 +14,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Ideas and First Steps](#ideas-and-first-steps)
 - [Web Apps and Management Systems](#web-apps-and-management-systems)
 - [Education](#education)
+- [Healthcare](#healthcare)
 
 ## How to Use This List
 
@@ -80,5 +81,18 @@ Schools, exams and learning.
 - [judge0](https://github.com/judge0/judge0) - Runs code in many languages inside a sandbox, with an API.
 - [anki](https://github.com/ankitects/anki) - Flashcards that come back just before you forget them, in Rust and Python.
 - [student-result-management-system](https://github.com/karthikrshet/student-result-management-system) - Result management for schools and colleges, in PHP and MySQL.
+
+**[Back to top](#contents)**
+
+## Healthcare
+
+Learn from these, but do not use a student project for real medical decisions.
+
+- [openmrs-core](https://github.com/openmrs/openmrs-core) - Medical record system used in many countries, in Java.
+- [openemr](https://github.com/openemr/openemr) - Health records and practice management, in PHP.
+- [health](https://github.com/frappe/health) - Hospital information system, in Python.
+- [MONAI](https://github.com/Project-MONAI/MONAI) - Deep learning for medical images, built on PyTorch.
+- [tutorials](https://github.com/Project-MONAI/tutorials) - Notebooks for finding and outlining organs and tumours in medical images.
+- [torchxrayvision](https://github.com/mlmed/torchxrayvision) - Datasets and models for chest X-rays.
 
 **[Back to top](#contents)**
