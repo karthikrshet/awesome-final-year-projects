@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**43 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**60 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -15,6 +15,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Web Apps and Management Systems](#web-apps-and-management-systems)
 - [Education](#education)
 - [Healthcare](#healthcare)
+- [Machine Learning and Computer Vision](#machine-learning-and-computer-vision)
 
 ## How to Use This List
 
@@ -94,5 +95,29 @@ Learn from these, but do not use a student project for real medical decisions.
 - [MONAI](https://github.com/Project-MONAI/MONAI) - Deep learning for medical images, built on PyTorch.
 - [tutorials](https://github.com/Project-MONAI/tutorials) - Notebooks for finding and outlining organs and tumours in medical images.
 - [torchxrayvision](https://github.com/mlmed/torchxrayvision) - Datasets and models for chest X-rays.
+
+**[Back to top](#contents)**
+
+## Machine Learning and Computer Vision
+
+Models that see, predict and recommend.
+
+- [scikit-learn](https://github.com/scikit-learn/scikit-learn) - Standard library for machine learning in Python, with many examples.
+- [opencv](https://github.com/opencv/opencv) - Library for working with images and video.
+- [ultralytics](https://github.com/ultralytics/ultralytics) - YOLO models for finding and following objects in images and video.
+- [supervision](https://github.com/roboflow/supervision) - Tools for counting, tracking and drawing what a vision model found.
+- [face_recognition](https://github.com/ageitgey/face_recognition) - Finds and recognises faces with a few lines of Python. Ask people before you use their photos.
+- [deepface](https://github.com/serengil/deepface) - Python framework that puts several face recognition models behind one interface.
+- [mediapipe-samples](https://github.com/google-ai-edge/mediapipe-samples) - Sample apps for hands, faces and body poses on phones and the web.
+- [EasyOCR](https://github.com/JaidedAI/EasyOCR) - Reads text in images in more than 80 languages.
+- [models](https://github.com/tensorflow/models) - Models from the TensorFlow team with code for training them.
+- [examples](https://github.com/pytorch/examples) - Short and complete examples for PyTorch.
+- [recommenders](https://github.com/recommenders-team/recommenders) - Notebooks that compare ways to build a recommendation system.
+- [Surprise](https://github.com/NicolasHug/Surprise) - Small Python library for recommendation systems with ratings.
+- [PlantNet-300K](https://github.com/plantnet/PlantNet-300K) - Dataset and training code for recognising plants.
+- [gradio](https://github.com/gradio-app/gradio) - Makes a web demo for your model in Python.
+- [streamlit](https://github.com/streamlit/streamlit) - Makes a data app from a Python script.
+- [ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) - Course on classic machine learning with lessons and quizzes.
+- [Data-Science-For-Beginners](https://github.com/microsoft/Data-Science-For-Beginners) - Course on data science with 20 lessons.
 
 **[Back to top](#contents)**
