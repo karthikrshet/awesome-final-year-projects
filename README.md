@@ -71,7 +71,7 @@ Where to look when you do not have an idea yet.
 - [public-apis](https://github.com/public-apis/public-apis) - Free APIs that can give your project real data.
 - [realworld](https://github.com/realworld-apps/realworld) - The same blog application built with many different frontends and backends.
 - [free-programming-books](https://github.com/EbookFoundation/free-programming-books) - Free programming books and courses in many languages, Hindi and Tamil included.
-- [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) - Roadmaps that show what to learn for each kind of developer job.
+- [developer-roadmap](https://github.com/nilbuild/developer-roadmap) - Roadmaps that show what to learn for each kind of developer job.
 - [first-contributions](https://github.com/firstcontributions/first-contributions) - Practice repository for your first pull request.
 
 **[Back to top](#contents)**
@@ -125,7 +125,7 @@ Learn from these, but do not use a student project for real medical decisions.
 
 - [openmrs-core](https://github.com/openmrs/openmrs-core) - Medical record system used in many countries, in Java.
 - [openemr](https://github.com/openemr/openemr) - Health records and practice management, in PHP.
-- [health](https://github.com/frappe/health) - Hospital information system, in Python.
+- [marley](https://github.com/earthians/marley) - Hospital information system, in Python.
 - [MONAI](https://github.com/Project-MONAI/MONAI) - Deep learning for medical images, built on PyTorch.
 - [tutorials](https://github.com/Project-MONAI/tutorials) - Notebooks for finding and outlining organs and tumours in medical images.
 - [torchxrayvision](https://github.com/mlmed/torchxrayvision) - Datasets and models for chest X-rays.
