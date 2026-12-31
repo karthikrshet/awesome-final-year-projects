@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**139 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**146 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -26,6 +26,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Payments and Finance](#payments-and-finance)
 - [Games and Graphics](#games-and-graphics)
 - [Interview Preparation](#interview-preparation)
+- [Report, Diagrams and Resume](#report-diagrams-and-resume)
 
 ## How to Use This List
 
@@ -278,5 +279,19 @@ For the weeks after the project.
 - [Java](https://github.com/TheAlgorithms/Java) - Algorithms in Java for learning.
 - [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) - Algorithms and data structures in JavaScript with explanations.
 - [computer-science](https://github.com/ossu/computer-science) - Complete computer science course made of free classes.
+
+**[Back to top](#contents)**
+
+## Report, Diagrams and Resume
+
+The part that gets marks.
+
+- [mermaid](https://github.com/mermaid-js/mermaid) - Draws flowcharts and class diagrams from text.
+- [drawio](https://github.com/jgraph/drawio) - Diagram editor for architecture and UML diagrams.
+- [overleaf](https://github.com/overleaf/overleaf) - LaTeX editor for writing a report together.
+- [phd-thesis-template](https://github.com/kks32/phd-thesis-template) - LaTeX template for a long report or thesis.
+- [Best-README-Template](https://github.com/othneildrew/Best-README-Template) - Template for the README of your project.
+- [resume](https://github.com/sb2nov/resume) - Resume on one page, in LaTeX.
+- [Awesome-CV](https://github.com/posquit0/Awesome-CV) - LaTeX template for a resume and a cover letter.
 
 **[Back to top](#contents)**
