@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**101 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**107 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -19,6 +19,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [AI Agents and Language Models](#ai-agents-and-language-models)
 - [Cyber Security](#cyber-security)
 - [IoT and Robotics](#iot-and-robotics)
+- [Mobile Apps](#mobile-apps)
 
 ## How to Use This List
 
@@ -184,5 +185,18 @@ Projects with sensors, boards and robots.
 - [Farmbot-Web-App](https://github.com/FarmBot/Farmbot-Web-App) - Web app of a robot that plants and waters a garden.
 - [frigate](https://github.com/blakeblackshear/frigate) - Finds people and objects in the video of security cameras.
 - [firmware](https://github.com/meshtastic/firmware) - Firmware for sending messages over long distances without a phone network.
+
+**[Back to top](#contents)**
+
+## Mobile Apps
+
+Android, iOS and Flutter.
+
+- [nowinandroid](https://github.com/android/nowinandroid) - Complete Android app by Google in Kotlin and Jetpack Compose.
+- [compose-samples](https://github.com/android/compose-samples) - Sample apps for Jetpack Compose.
+- [samples](https://github.com/flutter/samples) - Sample apps for Flutter.
+- [localsend](https://github.com/localsend/localsend) - Sends files between devices in the same network, in Flutter.
+- [apidash](https://github.com/foss42/apidash) - API client for desktop and mobile, in Flutter.
+- [smooth-app](https://github.com/openfoodfacts/smooth-app) - Scans food and shows what is in it, in Flutter.
 
 **[Back to top](#contents)**
