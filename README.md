@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**60 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**76 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -16,6 +16,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Education](#education)
 - [Healthcare](#healthcare)
 - [Machine Learning and Computer Vision](#machine-learning-and-computer-vision)
+- [AI Agents and Language Models](#ai-agents-and-language-models)
 
 ## How to Use This List
 
@@ -119,5 +120,28 @@ Models that see, predict and recommend.
 - [streamlit](https://github.com/streamlit/streamlit) - Makes a data app from a Python script.
 - [ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) - Course on classic machine learning with lessons and quizzes.
 - [Data-Science-For-Beginners](https://github.com/microsoft/Data-Science-For-Beginners) - Course on data science with 20 lessons.
+
+**[Back to top](#contents)**
+
+## AI Agents and Language Models
+
+Chatbots, assistants and agents.
+
+- [openclaw](https://github.com/openclaw/openclaw) - Personal AI assistant that runs on your own devices and answers in your chat apps.
+- [langchain](https://github.com/langchain-ai/langchain) - Framework for apps and agents that use language models.
+- [langgraph](https://github.com/langchain-ai/langgraph) - Builds agents as a graph of steps that can stop and continue.
+- [langflow](https://github.com/langflow-ai/langflow) - Builds AI workflows by connecting blocks on a page.
+- [browser-use](https://github.com/browser-use/browser-use) - Lets an AI agent use a web browser.
+- [ragflow](https://github.com/infiniflow/ragflow) - Answers questions about your documents and shows where the answer comes from.
+- [ollama](https://github.com/ollama/ollama) - Runs open language models on your own computer, without a paid key.
+- [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) - Code of a book that builds a small language model step by step.
+- [nanochat](https://github.com/karpathy/nanochat) - Small code base that trains a chat model from start to finish.
+- [micrograd](https://github.com/karpathy/micrograd) - Very small neural network engine for understanding how training works.
+- [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Many example apps with agents and document search.
+- [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) - Tutorials and example projects for language models and agents.
+- [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) - Course on building AI agents.
+- [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) - Course on building apps with generative AI.
+- [ai-chatbot](https://github.com/karthikrshet/ai-chatbot) - Chatbot for any website that answers from your own content and shows its sources.
+- [coderag](https://github.com/karthikrshet/coderag) - Answers questions about a codebase and shows what a change can break.
 
 **[Back to top](#contents)**
