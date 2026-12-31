@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**76 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**89 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -17,6 +17,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Healthcare](#healthcare)
 - [Machine Learning and Computer Vision](#machine-learning-and-computer-vision)
 - [AI Agents and Language Models](#ai-agents-and-language-models)
+- [Cyber Security](#cyber-security)
 
 ## How to Use This List
 
@@ -143,5 +144,25 @@ Chatbots, assistants and agents.
 - [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) - Course on building apps with generative AI.
 - [ai-chatbot](https://github.com/karthikrshet/ai-chatbot) - Chatbot for any website that answers from your own content and shows its sources.
 - [coderag](https://github.com/karthikrshet/coderag) - Answers questions about a codebase and shows what a change can break.
+
+**[Back to top](#contents)**
+
+## Cyber Security
+
+Only test systems that you own or that are made for practice.
+
+- [juice-shop](https://github.com/juice-shop/juice-shop) - Online shop with security holes on purpose, for practice.
+- [DVWA](https://github.com/digininja/DVWA) - PHP application with security holes in several levels.
+- [WebGoat](https://github.com/WebGoat/WebGoat) - Lessons about web security inside an insecure Java application.
+- [crAPI](https://github.com/OWASP/crAPI) - Insecure API for learning the most common API security risks.
+- [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) - Short guides for building secure applications.
+- [wstg](https://github.com/OWASP/wstg) - Guide for testing the security of web applications.
+- [CyberChef](https://github.com/gchq/CyberChef) - Encodes, encrypts and analyses data in the browser.
+- [Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) - Checks the security of Android and iOS apps.
+- [scapy](https://github.com/secdev/scapy) - Reads, builds and sends network packets in Python.
+- [zeek](https://github.com/zeek/zeek) - Watches network traffic and writes logs about it.
+- [lynis](https://github.com/CISOfy/lynis) - Checks the security settings of a Linux computer.
+- [passkey-payments](https://github.com/karthikrshet/passkey-payments) - Approves a payment with a passkey that is tied to the amount and the payee.
+- [mcp-kavach](https://github.com/karthikrshet/mcp-kavach) - Scans the tools of AI agents for leaked secrets and hidden instructions.
 
 **[Back to top](#contents)**
