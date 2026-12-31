@@ -6,13 +6,14 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**27 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**37 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
 - [How to Use This List](#how-to-use-this-list)
 - [Ideas and First Steps](#ideas-and-first-steps)
 - [Web Apps and Management Systems](#web-apps-and-management-systems)
+- [Education](#education)
 
 ## How to Use This List
 
@@ -62,5 +63,22 @@ Complete applications with logins, databases and reports.
 - [immich](https://github.com/immich-app/immich) - Photo and video library with search and a mobile app.
 - [supabase](https://github.com/supabase/supabase) - Backend platform with Postgres, logins and storage.
 - [eShop](https://github.com/dotnet/eShop) - Online shop that shows how to build services with .NET.
+
+**[Back to top](#contents)**
+
+## Education
+
+Schools, exams and learning.
+
+- [moodle](https://github.com/moodle/moodle) - Learning platform that many universities use, in PHP.
+- [lms](https://github.com/frappe/lms) - Learning management system for courses and batches, in Python and Vue.
+- [education](https://github.com/frappe/education) - Management of students, fees, timetables and exams, in Python.
+- [core](https://github.com/GibbonEdu/core) - School management platform, in PHP.
+- [kolibri](https://github.com/learningequality/kolibri) - Learning platform for places without internet, in Python.
+- [PrairieLearn](https://github.com/PrairieLearn/PrairieLearn) - Homework and exams with questions that change for each student.
+- [online-judge](https://github.com/DMOJ/online-judge) - Online judge and contest platform for programming, in Python.
+- [judge0](https://github.com/judge0/judge0) - Runs code in many languages inside a sandbox, with an API.
+- [anki](https://github.com/ankitects/anki) - Flashcards that come back just before you forget them, in Rust and Python.
+- [student-result-management-system](https://github.com/karthikrshet/student-result-management-system) - Result management for schools and colleges, in PHP and MySQL.
 
 **[Back to top](#contents)**
