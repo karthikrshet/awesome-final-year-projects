@@ -6,7 +6,7 @@
 
 Many project lists for students link to old code that nobody can run. Every project here is open source, and a check looks at each one every week to see that it is still there and still maintained. Pick one that is close to your idea, get it running, read how it works, and then build your own version or add something new to it.
 
-**133 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**139 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -25,6 +25,7 @@ Many project lists for students link to old code that nobody can run. Every proj
 - [Cloud, DevOps and Data](#cloud-devops-and-data)
 - [Payments and Finance](#payments-and-finance)
 - [Games and Graphics](#games-and-graphics)
+- [Interview Preparation](#interview-preparation)
 
 ## How to Use This List
 
@@ -264,5 +265,18 @@ Things that move on the screen.
 - [phaser](https://github.com/phaserjs/phaser) - Framework for 2D games in the browser.
 - [three.js](https://github.com/mrdoob/three.js) - 3D graphics in the browser.
 - [rickshaw-royale](https://github.com/karthikrshet/rickshaw-royale) - 3D battle royale around MG Road in Bengaluru, in Three.js.
+
+**[Back to top](#contents)**
+
+## Interview Preparation
+
+For the weeks after the project.
+
+- [system-design-primer](https://github.com/donnemartin/system-design-primer) - Explains how large systems are designed, with flashcards.
+- [coding-interview-university](https://github.com/jwasham/coding-interview-university) - Study plan for software engineering interviews.
+- [Python](https://github.com/TheAlgorithms/Python) - Algorithms in Python for learning.
+- [Java](https://github.com/TheAlgorithms/Java) - Algorithms in Java for learning.
+- [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) - Algorithms and data structures in JavaScript with explanations.
+- [computer-science](https://github.com/ossu/computer-science) - Complete computer science course made of free classes.
 
 **[Back to top](#contents)**
