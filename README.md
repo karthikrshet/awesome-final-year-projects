@@ -39,11 +39,11 @@ The ten projects in this list with the most stars on GitHub. This table updates 
 <!-- stars:start -->
 | Project | Stars | What it does |
 |---|---|---|
-| [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 572.6k | Guides for building your own database, Git, Docker and more from scratch. |
-| [public-apis](https://github.com/public-apis/public-apis) | 507.6k | Free APIs that can give your project real data. |
-| [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.6k | Free programming books and courses in many languages, Hindi and Tamil included. |
+| [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 572.7k | Guides for building your own database, Git, Docker and more from scratch. |
+| [public-apis](https://github.com/public-apis/public-apis) | 507.7k | Free APIs that can give your project real data. |
+| [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.7k | Free programming books and courses in many languages, Hindi and Tamil included. |
 | [openclaw](https://github.com/openclaw/openclaw) | 397.2k | Personal AI assistant that runs on your own devices and answers in your chat apps. |
-| [system-design-primer](https://github.com/donnemartin/system-design-primer) | 382.4k | Explains how large systems are designed, with flashcards. |
+| [system-design-primer](https://github.com/donnemartin/system-design-primer) | 382.5k | Explains how large systems are designed, with flashcards. |
 | [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.9k | Roadmaps that show what to learn for each kind of developer job. |
 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 366.4k | Study plan for software engineering interviews. |
 | [project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292.8k | Tutorials that build a complete application, sorted by language. |
